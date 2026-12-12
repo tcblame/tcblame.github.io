@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dot Gmail Push Pilot</title>
+  <link rel="stylesheet" href="site.css">
+  <meta name="google-site-verification" content="JZxEKVW69xV04EZVkyo3DuzL8zNCZNUXCHz8oeVL-xE">
+</head>
+<body>
+  <header class="page-header">
+    <a class="app-name" href="./">Dot Gmail Push Pilot</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Gmail replies in a local queue</h1>
+
+<p>Dot Gmail Push Pilot is a desktop integration for routing replies from a configured Gmail conversation into a queue on the operator’s computer.</p>
+<h2>How it works</h2>
+<p>Gmail sends a mailbox change notification to the app’s Google Cloud Pub/Sub subscription. The local program checks the message metadata against the configured conversation and sender, then creates one queue record for a matching inbox message.</p>
+<p>The app connects to a Gmail account through Google OAuth with Gmail read-only and Cloud Pub/Sub access. Setup and operation take place on the operator’s computer.</p>
+<p>Read the <a href="privacy.html">Privacy Policy</a> for details about access and storage, or the <a href="terms.html">Terms of Service</a> for the conditions of use.</p>
+  </main>
+</body>
+</html>

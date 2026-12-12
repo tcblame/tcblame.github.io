@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Dot Gmail Push Pilot</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="page-header">
+    <a class="app-name" href="./">Dot Gmail Push Pilot</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+
+<p>Effective <time datetime="2026-12-12">December 12, 2026</time>.</p>
+<p>This policy covers Dot Gmail Push Pilot and its use of Google user data.</p>
+<h2>Data accessed and used</h2>
+<p>The app requests Gmail read-only and Cloud Pub/Sub authorization. Gmail supplies the authorized mailbox address, mailbox history, message and conversation IDs, labels, and message headers used to identify the configured conversation and sender. Pub/Sub delivers mailbox change notifications containing the mailbox address and a history identifier. The app uses these data to find matching inbox replies and avoid creating duplicate queue records.</p>
+<h2>Storage, sharing and retention</h2>
+<p>Google processes authorization and notifications through Gmail and Cloud Pub/Sub. On the operator’s computer, the app stores the mailbox history checkpoint and the IDs of matching messages and conversations. An OAuth credential is kept in the operator’s private local directory to maintain access. The operator controls retention of the local queue and credential. Google retains Pub/Sub notifications according to the subscription’s settings.</p>
+<p>Google user data is used for the inbox-to-local-queue purpose described above. Dot Gmail Push Pilot’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Access and deletion</h2>
+<p>The mailbox owner can revoke the app’s access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. The operator can clear the queue and remove the credential from the private installation. For app or data questions, contact the maintainer through the <a href="https://github.com/tcblame/tcblame.github.io/issues">project’s issue tracker</a>.</p>
+  </main>
+</body>
+</html>
